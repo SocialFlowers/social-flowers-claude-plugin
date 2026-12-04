@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "social-flowers": {
+      "type": "http",
+      "url": "https://mcp.socialflowers.com/mcp"
+    }
+  }
+}
