@@ -1,7 +1,6 @@
 ---
 name: how-it-works
-description: "Explain how Social Flowers works and how to send flowers without the\
-  \ recipient\u2019s address."
+description: "Explain how Social Flowers works and how to send flowers without the recipient's address."
 ---
 
 # How It Works
