@@ -7,6 +7,8 @@
     "name": "Social Flowers",
     "url": "https://www.socialflowers.com/"
   },
+  "homepage": "https://www.socialflowers.com/",
   "icon": ".claude-plugin/icon.png",
+  "supportUrl": "https://www.socialflowers.com/customer-service/",
   "privacyPolicyUrl": "https://www.socialflowers.com/privacy/"
 }
