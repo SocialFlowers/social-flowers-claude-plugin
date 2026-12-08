@@ -58,8 +58,6 @@ Social Flowers allows people to make meaningful connections by sending fresh flo
 
 - Recipients can share through SocialFlowers.com or on social media by tagging Social Flowers. When they share through SocialFlowers.com, we pass the photo or video along to the sender
 
-- Both the recipient and the sender can **earn credits toward future orders**. [<u>See sharing and credit details</u>](https://www.socialflowers.com/how-it-works/#share)
-
 ## **Our History**
 
 Social Flowers has been delivering flowers since **2007**. It started with a simple idea. People should be able to send flowers even without the recipient’s delivery address.
