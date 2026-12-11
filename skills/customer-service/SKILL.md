@@ -29,9 +29,7 @@ If you need help with an existing order or would prefer to speak with someone, y
 
 **Call** 1-888-441-4215
 **Text** 501-406-0358
-**Email** service@socialflowers.com
 **Hours** Monday–Friday, 9 AM–5 PM ET · Saturday, 9 AM–1 PM ET
-**Website** socialflowers.com
 
 ### About Us
 
