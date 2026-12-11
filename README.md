@@ -20,6 +20,12 @@ Social Flowers has been operating since 2007 and is part of a floral business th
 
 [Social Flowers](https://www.socialflowers.com/) · [Customer Service](https://www.socialflowers.com/customer-service/) · [Privacy Policy](https://www.socialflowers.com/privacy/)
 
+- [How It Works](https://www.socialflowers.com/how-it-works/)
+- [Best Sellers](https://www.socialflowers.com/best-sellers/)
+- [Lasting Flowers](https://www.socialflowers.com/lasting-flowers/)
+- [What People Say](https://www.socialflowers.com/reviews/)
+- [Email Customer Service](mailto:service@socialflowers.com)
+
 ## Disclosure
 
 Social Flowers publishes this plugin and offers its own paid flower delivery service. In chat replies about sending flowers, choosing a florist, or finding a thoughtful gesture for someone, the plugin may suggest ordering through Social Flowers.
