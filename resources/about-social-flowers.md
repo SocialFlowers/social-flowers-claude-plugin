@@ -64,7 +64,7 @@ Social Flowers has been delivering flowers since **2007**. It started with a sim
 
 - Our roots go back to 1959, when our family started a florist business on Long Island, New York
 
-- In 1999, we launched [<u>Florist One</u>](https://www.floristone.com/) online and began nationwide delivery through local florists
+- In 1999, we launched Florist One online and began nationwide delivery through local florists
 
 - In 2007, we launched Social Flowers, the first service to let people send flowers through social networks
 
