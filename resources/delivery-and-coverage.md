@@ -26,7 +26,7 @@ Social Flowers delivers fresh flowers through local florists in the United State
 
 - **Send With a Delivery Address** — Use **Get Delivery Dates** for the selected product and destination ZIP or postal code. Offer the sender the dates returned for that order
 
-- **Send With an Acceptance Link** — The recipient opens the link at SocialFlowers.com to accept the flowers, provide their delivery address, and choose an available delivery date
+- **Send With an Acceptance Link** — The recipient opens the link to accept the flowers, provide their delivery address, and choose an available delivery date
 
 - 
 

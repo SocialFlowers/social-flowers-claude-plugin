@@ -12,7 +12,7 @@ Social Flowers allows people to make meaningful connections by sending fresh flo
 
   - If the sender provides neither an email address nor a mobile number, they share the Acceptance Link through social media or another channel
 
-  - The recipient opens the Acceptance Link at [<u>SocialFlowers.com</u>](https://socialflowers.com), enters the delivery address, and chooses a delivery date
+  - The recipient opens the Acceptance Link, enters the delivery address, and chooses a delivery date
 
   - The sender is **only charged if the recipient accepts**
 
@@ -22,7 +22,6 @@ Social Flowers allows people to make meaningful connections by sending fresh flo
 
   - This is the ‘traditional’ way of sending flowers
 
-[<u>Learn more about how Social Flowers works</u>](https://www.socialflowers.com/how-it-works/)
 
 **About Our Flower Delivery**
 
@@ -48,15 +47,15 @@ Social Flowers allows people to make meaningful connections by sending fresh flo
 
 - **Lasting Flowers**
 
-  - [<u>Lasting Flowers</u>](https://www.socialflowers.com/lasting-flowers/) are real, preserved flowers that stay vibrant for years. They’re soft to the touch, lightly fragrant, and require no watering
+  - Lasting Flowers are real, preserved flowers that stay vibrant for years. They’re soft to the touch, lightly fragrant, and require no watering
 
   - They make a thoughtful gesture last and serve as a reminder of the connection behind it
 
 ## **What People Say**
 
-- Recipients share real photos and videos of themselves with their flowers. [<u>See What People Say</u>](https://www.socialflowers.com/reviews/)
+- Recipients share real photos and videos of themselves with their flowers.
 
-- Recipients can share through SocialFlowers.com or on social media by tagging Social Flowers. When they share through SocialFlowers.com, we pass the photo or video along to the sender
+- Recipients can share through the Social Flowers website or on social media by tagging Social Flowers. When they share through the Social Flowers website, we pass the photo or video along to the sender
 
 ## **Our History**
 

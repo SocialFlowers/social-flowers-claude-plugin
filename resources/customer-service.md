@@ -8,7 +8,6 @@ Social Flowers Customer Service can help with delivery issues, requests to chang
 
 - **Text** 1-501-406-0358
 
-- **Email** [<u>service@socialflowers.com</u>](mailto:service@socialflowers.com)
 
 ## **Customer Service Hours**
 
@@ -42,6 +41,5 @@ The sender receives an order confirmation email and a text message with Social F
 
 When flowers are sent with an Acceptance Link, the recipient provides the delivery address directly to Social Flowers. Social Flowers keeps that address private from the sender.
 
-[<u>Social Flowers Customer Service</u>](https://www.socialflowers.com/customer-service/)
 
 **Last updated** LAUNCH_DATE

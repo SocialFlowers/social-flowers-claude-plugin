@@ -14,7 +14,7 @@ Social Flowers offers two ways to send flowers through an agent. With an **Accep
 
 ## **Add a Card or Use a Saved Card**
 
-- To add a card, the sender enters their payment details in a secure window that opens inside the AI interface. The card details go directly to the payment provider, and the sender can use the card right away without visiting SocialFlowers.com
+- To add a card, the sender enters their payment details in a secure window that opens inside the AI interface. The card details go directly to the payment provider, and the sender can use the card right away without visiting the Social Flowers website
 
 - If a card is already saved to the verified Social Flowers account, the sender can use it
 
@@ -48,7 +48,7 @@ Social Flowers offers two ways to send flowers through an agent. With an **Accep
 
 - The sender receives an order confirmation email and a text message with Social Flowers contact information
 
-- The recipient opens the Acceptance Link at SocialFlowers.com. There, they can accept the flowers, enter a delivery address, and choose an available delivery date
+- The recipient opens the Acceptance Link. There, they can accept the flowers, enter a delivery address, and choose an available delivery date
 
 - When Social Flowers sends the link by email or text, the recipient gets the first message when the order is placed. If they haven’t accepted, Social Flowers sends reminders on days 3 and 5. The recipient has seven days to accept
 
@@ -76,6 +76,5 @@ The Acceptance Link can be a surprise in itself. The recipient finds out that so
 
 - The flowers are delivered on the selected date
 
-[<u>How It Works on SocialFlowers.com</u>](https://www.socialflowers.com/how-it-works/) · [<u>Social Flowers Customer Service</u>](https://www.socialflowers.com/customer-service/)
 
 **Last updated** LAUNCH_DATE

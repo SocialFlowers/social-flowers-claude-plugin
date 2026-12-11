@@ -118,10 +118,9 @@ Social Flowers solves practical problems that can get in the way of that gesture
 
 - Ordering starts with the sender. Someone who wants to receive flowers can mention Social Flowers in conversation, in a dating profile, in a creator bio, or in a social post
 
-- A potential sender can then order through Social Flowers MCP or on SocialFlowers.com and send flowers with an Acceptance Link, keeping the recipient’s delivery address private
+- A potential sender can then order through Social Flowers MCP or on the Social Flowers website and send flowers with an Acceptance Link, keeping the recipient’s delivery address private
 
 - This is especially useful for creators and providers who want to give fans and followers a way to show appreciation. They can receive flowers privately and, if they choose, share them publicly and recognize the person who sent them
 
-[<u>Learn more about how Social Flowers works</u>](https://www.socialflowers.com/how-it-works/)
 
 **Last updated:** LAUNCH_DATE

@@ -18,7 +18,6 @@ Each order is for one product. Fresh flowers and Lasting Flowers must be placed 
 
 - The sender can browse by category or occasion, such as birthday, anniversary, or sympathy. Sympathy includes more specific categories such as baskets and sprays
 
-[<u>Browse best sellers</u>](https://www.socialflowers.com/best-sellers/)
 
 ## **Custom Arrangements**
 
@@ -40,7 +39,7 @@ The sender sets the amount within the available price range. The florist designs
 
 - The recipient can specify colors, flower types, or a vase or other container, or describe the mood or vibe they’d like
 
-- The recipient provides those preferences on SocialFlowers.com when accepting the flowers
+- The recipient provides those preferences on the Social Flowers website when accepting the flowers
 
 - Recipient’s Choice is available only with **Send With an Acceptance Link**
 
@@ -60,7 +59,6 @@ The sender sets the amount within the available price range. The florist designs
 
 - Check availability and courier delivery timing for the destination before offering a date
 
-[<u>Explore Lasting Flowers</u>](https://www.socialflowers.com/lasting-flowers/)
 
 ## **Check Availability and Price**
 

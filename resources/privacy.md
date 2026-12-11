@@ -16,6 +16,5 @@
 
 - Share the Acceptance Link privately with the intended recipient. Anyone with the link can accept the flowers
 
-[<u>Read the Social Flowers Privacy Policy</u>](https://www.socialflowers.com/privacy/)
 
 **Last updated:** LAUNCH_DATE
